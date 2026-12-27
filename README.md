@@ -6,6 +6,8 @@ A unit testing practice project built with JavaScript (ES6 modules), Jest, Babel
 
 ```text
 .
+├── assets/
+│   └── test-results.png
 ├── src/
 │   ├── analyzeArray.js
 │   ├── caesarCipher.js
@@ -56,6 +58,10 @@ Run tests with a code coverage report:
 ```bash
 npm run test:coverage
 ```
+
+### Test Results
+
+![Jest Test Suite and Coverage Results](assets/test-results.png)
 
 ## Implemented Utilities & Error Handling
 
